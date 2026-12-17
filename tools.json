@@ -1,0 +1,4988 @@
+{
+ "schema_version": 2,
+ "measured_at": "2026-12-17T20:24:44Z",
+ "cutoff_days": 365,
+ "cutoff_date": "2025-12-17",
+ "measured_from": "GitHub REST API v3: /repos · /license · /commits?per_page=1 · /contents (الجذر) · README الخام",
+ "rules": {
+  "include": "فيه ملف رخصة (مفتوح المصدر) + مش مؤرشف + آخر كوميت خلال 365 يوم + نصّه مايقولش إنه محتاج دفع",
+  "license_is_not_a_filter": "الرخصة بتتسجل مش بتفلتر؛ المرفوض بس: بلا رخصة، أو مؤرشف، أو ميّت، أو محتاج دفع",
+  "needs_quote_rule": "أي حقل needs لازم معاه source_quote بنصه من README؛ حقل بلا اقتباس = غير متحقق",
+  "ready_rule": "الجاهزية مقيسة من ملفات البناء في الجذر (pyproject/package.json/Dockerfile/build.gradle…) مش من README",
+  "jareh_rule": "usable_for_jareh = yes | needs_device | no. الدفع أو GPU إجباري = no فورًا. أداة بلا apply_to = مش هنستخدمها"
+ },
+ "counts": {
+  "Agents": 32,
+  "Android": 26,
+  "Backend": 31,
+  "DevOps": 38,
+  "total": 127
+ },
+ "tools": [
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "567-labs/instructor",
+   "url": "https://github.com/567-labs/instructor",
+   "role_ar": "مخرجات منظمة من الموديل بـPydantic",
+   "role_source": "authored",
+   "enables_ar": "مخرجات JSON منظمة بمخطط Pydantic",
+   "compose_ar": "مع أي موديل، وجوه fastapi",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-26T20:07:25Z",
+   "archived": false,
+   "stars": 14200,
+   "manifests": [
+    "pyproject.toml",
+    "requirements.txt"
+   ],
+   "ready_ar": [
+    "pip",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "Instructor](https://python.useinstructor.com/installation/) and set `OPENAI_API_KEY` to run this example. ```python import instructor from pydantic impo"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "team, adding typed tools, replayable datasets, evals, and production dashboards while using the same Pydantic models. Dive into the [PydanticAI docs"
+    }
+   ],
+   "readme_bytes": 8782,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/567-labs/instructor + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "agno-agi/agno",
+   "url": "https://github.com/agno-agi/agno",
+   "role_ar": "إطار وكلاء خفيف بأدوات وذاكرة",
+   "role_source": "authored",
+   "enables_ar": "وكيل خفيف بأدوات وذاكرة وتخزين",
+   "compose_ar": "مع أي مزوّد، والواجهة على streamlit أو gradio",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T12:41:19Z",
+   "archived": false,
+   "stars": 43537,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 4316,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/agno-agi/agno + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "Arize-ai/phoenix",
+   "url": "https://github.com/Arize-ai/phoenix",
+   "role_ar": "مراقبة وتقييم تطبيقات LLM",
+   "role_source": "authored",
+   "enables_ar": "مراقبة وتجارب وتقييم بصري",
+   "compose_ar": "مع openllmetry للتتبّع",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:15:00Z",
+   "archived": false,
+   "stars": 12705,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "docker-compose.yml",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "docker",
+    "docker compose",
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "| | <img src=\"https://unpkg.com/@lobehub/icons-static-png@latest/dark/nvidia-color.png\" height=\"14\"> | [NVIDIA NeMo](https://arize.com/docs/phoeni"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "your local machine, a containerized deployment, or in the cloud. See [Self-Hosting](https://arize.com/docs/phoenix/self-hosting) for a walkthrough of"
+    }
+   ],
+   "readme_bytes": 61809,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/Arize-ai/phoenix + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools",
+    "backend"
+   ],
+   "repo": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "role_ar": "واجهة واحدة لكل مزوّدي الموديلات",
+   "role_source": "authored",
+   "enables_ar": "واجهة موحّدة لكل المزوّدين + تحكم تكلفة",
+   "compose_ar": "تحت أي إطار: langchain أو crewai أو agno",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:17:39Z",
+   "archived": false,
+   "stars": 65231,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "llm` ```python from litellm import completion import os os.environ[\"OPENAI_API_KEY\"] = \"your-openai-key\" os.environ[\"ANTHROPIC_API_KEY\"] = \"your-anthrop"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "tellm.ai/docs/providers/nscale) | ✅ | ✅ | ✅ | | | | | | | | | [Nvidia NIM (`nvidia_nim`)](https://docs.litellm.ai/docs/providers/nvidia_nim"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "irtual keys, spend tracking, guardrails, load balancing, and an admin dashboard out of the box - **8ms P95 latency** at 1k RPS ([benchmarks](https://"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "</p> <p align=\"center\">Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format.</p> <p al"
+    }
+   ],
+   "readme_bytes": 41019,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/BerriAI/litellm + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "chroma-core/chroma",
+   "url": "https://github.com/chroma-core/chroma",
+   "role_ar": "قاعدة متجهات خفيفة محلية",
+   "role_source": "authored",
+   "enables_ar": "قاعدة متجهات محلية بسطر واحد",
+   "compose_ar": "تحت langchain أو llama_index",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-28T02:53:25Z",
+   "archived": false,
+   "stars": 29902,
+   "manifests": [
+    "Cargo.toml",
+    "Dockerfile",
+    "docker-compose.yml",
+    "pyproject.toml",
+    "requirements.txt"
+   ],
+   "ready_ar": [
+    "cargo",
+    "docker",
+    "docker compose",
+    "pip",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 3265,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/chroma-core/chroma + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "comet-ml/opik",
+   "url": "https://github.com/comet-ml/opik",
+   "role_ar": "تتبّع وتقييم وتجارب للـLLM",
+   "role_source": "authored",
+   "enables_ar": "تتبّع وتجارب وتقييم للـLLM",
+   "compose_ar": "مع أي إطار LLM",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:22:09Z",
+   "archived": false,
+   "stars": 23653,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "you for your Opik server address (for self-hosted instances) or your API key and workspace (for Comet.com): ```bash opik configure ``` > [!TIP]"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "prove prompts and agents. - **Production-Ready Monitoring**: Scalable dashboards and online evaluation rules. - **Opik Guardrails**: Features to help"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "_opik_link&utm_campaign=opik\">Comet</a>. Apache-2.0 licensed, free to self-host the full platform, with 20,000+ GitHub stars. </p> <div align=\"cente"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "| Enterprise only for Weave itself | Yes, core | Enterprise only | | Free tier available (cloud or self-hosted) | Yes, both | Yes, cloud | Yes, self"
+    }
+   ],
+   "readme_bytes": 40626,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/comet-ml/opik + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "confident-ai/deepeval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "role_ar": "اختبارات تقييم للـLLM جوه CI",
+   "role_source": "authored",
+   "enables_ar": "اختبارات تقييم في CI ببوابة نجاح/فشل",
+   "compose_ar": "مع pytest وactions/runner",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-15T01:50:32Z",
+   "archived": false,
+   "stars": 20307,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "` Follow the instructions in the CLI to create an account, copy your API key, and paste it into the CLI. All test cases will automatically be logg"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "al works with **Python>=3.10+**. ``` pip install -U deepeval ``` ## Create an account (highly recommended) Using the `deepeval` platform will allow you to"
+    }
+   ],
+   "readme_bytes": 30553,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/confident-ai/deepeval + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "crewAIInc/crewAI",
+   "url": "https://github.com/crewAIInc/crewAI",
+   "role_ar": "تنسيق فريق وكلاء على مهمة واحدة",
+   "role_source": "authored",
+   "enables_ar": "فريق وكلاء بأدوار على مهمة واحدة",
+   "compose_ar": "فوق litellm للموديلات، وتقييمه بـragas أو deepeval",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T08:47:23Z",
+   "archived": false,
+   "stars": 61993,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "ew, set the required keys in your `.env` file: - Your model provider API key — see [LLM setup](https://docs.crewai.com/en/concepts/llms#setting-up"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "to ensure uninterrupted operation and quick resolution of issues. - **On-premise and Cloud Deployment Options**: Deploy CrewAI AMP on-premise or in"
+    }
+   ],
+   "readme_bytes": 32431,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/crewAIInc/crewAI + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory",
+    "tools"
+   ],
+   "repo": "deepset-ai/haystack",
+   "url": "https://github.com/deepset-ai/haystack",
+   "role_ar": "خطوط RAG وبحث جاهزة للإنتاج",
+   "role_source": "authored",
+   "enables_ar": "خطوط بحث وRAG جاهزة للإنتاج",
+   "compose_ar": "مع qdrant مخزن، وfastapi للنشر",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T15:27:30Z",
+   "archived": false,
+   "stars": 27259,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "ps://www.meta.com/about), [Databricks](https://www.databricks.com/), [NVIDIA](https://developer.nvidia.com/blog/reducing-development-time-for-inte"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "de templates, and scale securely with deployment guides for cloud and on-prem environments with **Haystack Enterprise Starter**. Read more about it"
+    }
+   ],
+   "readme_bytes": 13752,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/deepset-ai/haystack + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "EleutherAI/lm-evaluation-harness",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+   "role_ar": "بيسلاينات قياسية لتقييم الموديلات",
+   "role_source": "authored",
+   "enables_ar": "أرقام قياسية لمقارنة الموديلات",
+   "compose_ar": "مع vllm أو ollama محليًا",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T18:46:52Z",
+   "archived": false,
+   "stars": 14690,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "sted inference servers. To call a hosted model, use: ```bash export OPENAI_API_KEY=YOUR_KEY_HERE lm_eval --model openai-completions \\ --model_args m"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "7628290), and is used internally by dozens of organizations including NVIDIA, Cohere, BigScience, BigCode, Nous Research, and Mosaic ML. ## Insta"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ess runs. First, head to [hub.zenoml.com](https://hub.zenoml.com) to create an account and get an API key [on your account page](https://hub.zenoml.com/acco"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "hope to implement support for the most commonly used performant local/self-hosted inference servers. To call a hosted model, use: ```bash export OP"
+    }
+   ],
+   "readme_bytes": 60870,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/EleutherAI/lm-evaluation-harness + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "google/adk-python",
+   "url": "https://github.com/google/adk-python",
+   "role_ar": "إطار وكلاء من جوجل",
+   "role_source": "authored",
+   "enables_ar": "إطار وكلاء جوجل بأدوات وجلسات",
+   "compose_ar": "مع Gemini، وfastapi للنشر",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:22:01Z",
+   "archived": false,
+   "stars": 22700,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 9452,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/google/adk-python + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools",
+    "eval"
+   ],
+   "repo": "guardrails-ai/guardrails",
+   "url": "https://github.com/guardrails-ai/guardrails",
+   "role_ar": "تحقق من مخرجات الموديل بقواعد",
+   "role_source": "authored",
+   "enables_ar": "قواعد تحقق على مخرجات الموديل",
+   "compose_ar": "حول أي وكيل قبل ما الرد يطلع",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-08-26T19:53:51Z",
+   "archived": false,
+   "stars": 7698,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "\"http://localhost:8000/guards/two-word-guard/openai/v1/\" os.environ[\"OPENAI_API_KEY\"] = \"youropenaikey\" messages = [ { \"role\": \"user"
+    }
+   ],
+   "readme_bytes": 9744,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/guardrails-ai/guardrails + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "huggingface/smolagents",
+   "url": "https://github.com/huggingface/smolagents",
+   "role_ar": "وكلاء بكتابة كود بأقل سطور",
+   "role_source": "authored",
+   "enables_ar": "وكلاء بكتابة كود بأقل سطور",
+   "compose_ar": "مع أي موديل، وساندبوكس للتنفيذ",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T13:50:50Z",
+   "archived": false,
+   "stars": 30871,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "docker",
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "model_id=\"anthropic/claude-4-sonnet-latest\", temperature=0.2, api_key=os.environ[\"ANTHROPIC_API_KEY\"] ) ``` </details> <details> <summary>"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "ml-org/gpt-oss-20b-GGUF:MXFP4\") ``` </details> <details> <summary> <b>NVIDIA NIM models</b></summary> ```py from smolagents import NvidiaModel #"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "sandboxes, simplest to set up - [Docker](https://www.docker.com/) — self-hosted container isolation The built-in `LocalPythonExecutor` is **not a"
+    }
+   ],
+   "readme_bytes": 14732,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/huggingface/smolagents + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "langchain-ai/langchain",
+   "url": "https://github.com/langchain-ai/langchain",
+   "role_ar": "بناء سلاسل أدوات وموديلات ببايثون",
+   "role_source": "authored",
+   "enables_ar": "خط أنابيب كامل: موديل + أدوات + ذاكرة في كود واحد",
+   "compose_ar": "يتركب على أي مزوّد عبر litellm، والذاكرة على pgvector أو chroma",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:12:29Z",
+   "archived": false,
+   "stars": 150911,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 5891,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/langchain-ai/langchain + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "langchain-ai/langgraph",
+   "url": "https://github.com/langchain-ai/langgraph",
+   "role_ar": "وكلاء بحالة ورسم بياني للخطوات",
+   "role_source": "authored",
+   "enables_ar": "وكلاء بحالة: فروع وحلقات واستئناف بعد الفشل",
+   "compose_ar": "فوق langchain، والتتبّع على langfuse",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T09:21:36Z",
+   "archived": false,
+   "stars": 46455,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 6351,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/langchain-ai/langgraph + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "langfuse/langfuse",
+   "url": "https://github.com/langfuse/langfuse",
+   "role_ar": "تتبّع وإدارة برومتات وتقييم",
+   "role_source": "authored",
+   "enables_ar": "تتبّع كل نداء وتكلفته + إدارة برومتات",
+   "compose_ar": "يتركب على أي إطار بـSDK أو OTEL",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:07:14Z",
+   "archived": false,
+   "stars": 38763,
+   "manifests": [
+    "docker-compose.yml",
+    "package.json"
+   ],
+   "ready_ar": [
+    "docker compose",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "and model, and record every call as a Langfuse trace. - [Metrics and Dashboards](https://langfuse.com/docs/metrics/overview): Track latency, cost, a"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "loud</strong> </a> · <a href=\"https://langfuse.com/self-hosting\"> <strong>Self-Host</strong> </a> ·"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "### Langfuse Cloud Managed deployment by the Langfuse team, generous free tier, no credit card required. **[Sign up for Langfuse Cloud →](https://l"
+    }
+   ],
+   "readme_bytes": 58771,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/langfuse/langfuse + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "letta-ai/letta",
+   "url": "https://github.com/letta-ai/letta",
+   "role_ar": "وكيل بذاكرة طويلة (MemGPT سابقًا)",
+   "role_source": "authored",
+   "enables_ar": "وكيل بذاكرة طويلة وإدارة سياق",
+   "compose_ar": "مع postgres للتخزين، وlitellm للموديل",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-10-18T22:28:01Z",
+   "archived": false,
+   "stars": 25759,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "tive terminal UI: ```bash letta ``` Run the App Server for local or self-hosted agents: ```bash letta server ``` You can also use Letta through:"
+    }
+   ],
+   "readme_bytes": 1477,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/letta-ai/letta + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "mem0ai/mem0",
+   "url": "https://github.com/mem0ai/mem0",
+   "role_ar": "طبقة ذاكرة دائمة للوكيل",
+   "role_source": "authored",
+   "enables_ar": "ذاكرة دائمة للوكيل بين الجلسات",
+   "compose_ar": "مع qdrant أو chroma كمخزن",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T11:29:40Z",
+   "archived": false,
+   "stars": 70640,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "art\"></a> ### Sign up as an agent AI agents can mint a working Mem0 API key in under five seconds — no email, no dashboard, no OTP. Four commands"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "n user behavior ## 🚀 Quickstart Guide <a name=\"quickstart\"></a> ### Sign up as an agent AI agents can mint a working Mem0 API key in under five"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "an agent](https://docs.mem0.ai/platform/agent-signup). | | Library | Self-Hosted Server | Cloud Platform | |---|---------|-------------------|------"
+    }
+   ],
+   "readme_bytes": 11876,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/mem0ai/mem0 + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "microsoft/semantic-kernel",
+   "url": "https://github.com/microsoft/semantic-kernel",
+   "role_ar": "إطار مايكروسوفت لدمج الموديلات في الكود",
+   "role_source": "authored",
+   "enables_ar": "دمج موديلات وأدوات في C# وPython",
+   "compose_ar": "مع pgvector للذاكرة، وأي مزوّد عبر litellm",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-15T19:42:43Z",
+   "archived": false,
+   "stars": 28889,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "ariable for your AI Services: **Azure OpenAI:** ```bash export AZURE_OPENAI_API_KEY=AAA.... ``` **or OpenAI directly:** ```bash export OPENAI_API_KEY=sk"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "i-services/openai-service), [Hugging Face](https://huggingface.co/), [NVidia](https://www.nvidia.com/en-us/ai-data-science/products/nim-microservi"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "nnectors.ai.open_ai import AzureChatCompletion, OpenAIChatCompletion billing_agent = ChatCompletionAgent( service=AzureChatCompletion(),"
+    }
+   ],
+   "readme_bytes": 14459,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/microsoft/semantic-kernel + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "milvus-io/milvus",
+   "url": "https://github.com/milvus-io/milvus",
+   "role_ar": "قاعدة متجهات للأحجام الكبيرة",
+   "role_source": "authored",
+   "enables_ar": "متجهات بمليارات الصفوف",
+   "compose_ar": "docker أو helm، ومع أي إطار RAG",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:10:25Z",
+   "archived": false,
+   "stars": 46900,
+   "manifests": [
+    "Makefile",
+    "docker-compose.yml",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker compose",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "_or_zilliz_cloud>\", token=\"<username_and_password_or_zilliz_cloud_api_key>\") ``` With the client, you can create collection: ```python clien"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "ritten in Go and C++, Milvus implements hardware acceleration for CPU/GPU to achieve best-in-class vector search performance. Thanks to its [fu"
+    }
+   ],
+   "readme_bytes": 71106,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/milvus-io/milvus + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "modelcontextprotocol/modelcontextprotocol",
+   "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+   "role_ar": "مواصفة MCP لربط الوكيل بالأدوات",
+   "role_source": "authored",
+   "enables_ar": "مواصفة ربط الوكيل بالأدوات (MCP)",
+   "compose_ar": "كل عميل وسيرفر MCP بيتبعها",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T05:32:31Z",
+   "archived": false,
+   "stars": 9950,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 1511,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools",
+    "eval"
+   ],
+   "repo": "NVIDIA-NeMo/Guardrails",
+   "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENCES-3rd-party",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T21:31:29Z",
+   "archived": false,
+   "stars": 7711,
+   "manifests": [
+    "Cargo.toml",
+    "Dockerfile",
+    "Makefile",
+    "package.json",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "cargo",
+    "docker",
+    "بناء من المصدر (make)",
+    "npm",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "port agent's proposed refund against a $500 limit, without a model or API key. Install the optional CEL extra for this example: ```bash pip instal"
+    },
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "# NVIDIA NeMo Guardrails Library [![License](https://img.shields.io/badge/Lic"
+    }
+   ],
+   "readme_bytes": 19217,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/NVIDIA/NeMo-Guardrails + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "openai/openai-agents-python",
+   "url": "https://github.com/openai/openai-agents-python",
+   "role_ar": "إطار وكلاء رسمي من OpenAI بـhandoffs",
+   "role_source": "authored",
+   "enables_ar": "وكلاء بـhandoffs وأدوات بسيطة",
+   "compose_ar": "محتاج مفتاح مزوّد، والتتبّع على langfuse",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:13:57Z",
+   "archived": false,
+   "stars": 31327,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "st agents The SDK supports four primary ways to run agents. Set the `OPENAI_API_KEY` environment variable before running any of these examples. ### Run"
+    }
+   ],
+   "readme_bytes": 9009,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/openai/openai-agents-python + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "pgvector/pgvector",
+   "url": "https://github.com/pgvector/pgvector",
+   "role_ar": "بحث متجهات جوّه Postgres",
+   "role_source": "authored",
+   "enables_ar": "بحث متجهات جوّه نفس قاعدة البيانات",
+   "compose_ar": "مع postgres وsqlalchemy — من غير خدمة زيادة",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:07:01Z",
+   "archived": false,
+   "stars": 24052,
+   "manifests": [
+    "Dockerfile",
+    "Makefile"
+   ],
+   "ready_ar": [
+    "docker",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 42051,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/pgvector/pgvector + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "promptfoo/promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "role_ar": "اختبار ومقارنة برومتات بفيكتورات",
+   "role_source": "authored",
+   "enables_ar": "اختبار برومتات ومقارنة موديلات بفيكتورات",
+   "compose_ar": "في CI على actions/runner",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T09:48:43Z",
+   "archived": false,
+   "stars": 28555,
+   "manifests": [
+    "Dockerfile",
+    "package.json"
+   ],
+   "ready_ar": [
+    "docker",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "to run any command without installing. Most LLM providers require an API key. Set yours as an environment variable: ```sh export OPENAI_API_KEY=s"
+    }
+   ],
+   "readme_bytes": 4595,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/promptfoo/promptfoo + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "tools"
+   ],
+   "repo": "pydantic/pydantic-ai",
+   "url": "https://github.com/pydantic/pydantic-ai",
+   "role_ar": "وكلاء بأنواع وتحقق من المخرجات",
+   "role_source": "authored",
+   "enables_ar": "وكلاء بمخرجات مضمونة النوع",
+   "compose_ar": "مع fastapi لتقديم الوكيل كـAPI",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:53:37Z",
+   "archived": false,
+   "stars": 21754,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "antic.dev/docs/ai/harness/), and tell it what you'd like to build. No API key needed to start (there's a built-in [`'test'` model](https://pydantic"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "https://pydantic.dev/pricing/) that needs no credit card, and you can sign up with just a GitHub account, so you can use it while you develop even"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "-prices](https://github.com/pydantic/genai-prices), which keeps model pricing current, and [Monty](https://github.com/pydantic/monty), the sandboxe"
+    }
+   ],
+   "readme_bytes": 26477,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/pydantic/pydantic-ai + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "qdrant/qdrant",
+   "url": "https://github.com/qdrant/qdrant",
+   "role_ar": "قاعدة متجهات للبحث الدلالي",
+   "role_source": "authored",
+   "enables_ar": "بحث متجهات سريع بمستوى إنتاج",
+   "compose_ar": "مع fastapi كخدمة، وأي إطار RAG",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-15T11:22:11Z",
+   "archived": false,
+   "stars": 36072,
+   "manifests": [
+    "Cargo.toml",
+    "Dockerfile"
+   ],
+   "ready_ar": [
+    "cargo",
+    "docker"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "CPU x86-x64 and Neon architectures to deliver better performance. * **GPU Support** - for accelerated indexing, with support for NVIDIA and AMD"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "managed **[Qdrant Cloud](https://cloud.qdrant.io/)** ⛅ including a **free tier**. <p align=\"center\"> <strong><a href=\"https://qdrant.tech/documenta"
+    }
+   ],
+   "readme_bytes": 11530,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/qdrant/qdrant + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory",
+    "tools"
+   ],
+   "repo": "run-llama/llama_index",
+   "url": "https://github.com/run-llama/llama_index",
+   "role_ar": "فهرسة مستندات والبحث جواها (RAG)",
+   "role_source": "authored",
+   "enables_ar": "RAG: فهرسة مستنداتك وسؤالها بمصادر",
+   "compose_ar": "مع chroma أو qdrant كمخزن متجهات",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T22:19:39Z",
+   "archived": false,
+   "stars": 53285,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "source=github&utm_campaign=2026--)** — Create an account and get your API key. - **Parse** — Agentic OCR and document parsing (130+ formats). [Docs"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "G). You can use it with the LlamaIndex framework or standalone. - **[Sign up for LlamaParse](https://cloud.llamaindex.ai?utm_medium=li_github&utm_"
+    }
+   ],
+   "readme_bytes": 11558,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/run-llama/llama_index + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "stanfordnlp/dspy",
+   "url": "https://github.com/stanfordnlp/dspy",
+   "role_ar": "تحسين البرومتات والخطوط تلقائيًا",
+   "role_source": "authored",
+   "enables_ar": "تحسين البرومت والخط تلقائيًا من أمثلة",
+   "compose_ar": "مع أي موديل، والقياس على lm-evaluation-harness",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:20:08Z",
+   "archived": false,
+   "stars": 39566,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 5056,
+   "verified_at": "2026-12-17T20:24:45Z",
+   "source": "https://api.github.com/repos/stanfordnlp/dspy + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "traceloop/openllmetry",
+   "url": "https://github.com/traceloop/openllmetry",
+   "role_ar": "تتبّع OpenTelemetry لتطبيقات LLM",
+   "role_source": "authored",
+   "enables_ar": "تتبّع OpenTelemetry لأي تطبيق LLM",
+   "compose_ar": "مع jaeger أو grafana للعرض",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T11:43:57Z",
+   "archived": false,
+   "stars": 7583,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 10623,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/traceloop/openllmetry + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "eval"
+   ],
+   "repo": "vibrantlabsai/ragas",
+   "url": "https://github.com/vibrantlabsai/ragas",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-14T02:30:59Z",
+   "archived": false,
+   "stars": 16626,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "\"__main__\": asyncio.run(main()) ``` > **Note**: Make sure your `OPENAI_API_KEY` environment variable is set. Find the complete [Quickstart Guide](h"
+    }
+   ],
+   "readme_bytes": 6966,
+   "verified_at": "2026-12-17T20:24:47Z",
+   "source": "https://api.github.com/repos/explodinggradients/ragas + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Agents",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "memory"
+   ],
+   "repo": "weaviate/weaviate",
+   "url": "https://github.com/weaviate/weaviate",
+   "role_ar": "قاعدة متجهات ببحث هجين",
+   "role_source": "authored",
+   "enables_ar": "بحث هجين (نص + متجه) بمخطط",
+   "compose_ar": "مع llama_index، وdocker للتشغيل",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T14:29:45Z",
+   "archived": false,
+   "stars": 16999,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "docker-compose.yml",
+    "go.mod",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "docker",
+    "docker compose",
+    "go",
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 19615,
+   "verified_at": "2026-12-17T20:24:46Z",
+   "source": "https://api.github.com/repos/weaviate/weaviate + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "needs_device",
+   "jareh_reason_ar": "أداة بتشتغل على جهاز أندرويد نفسه (IDE/وكيل على الموبايل) — محتاجة تليفون",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "AAswordman/Operit",
+   "url": "https://github.com/AAswordman/Operit",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "وكيل على أندرويد بأدوات وMCP",
+   "compose_ar": "بيشتغل كتطبيق ويربط أدوات عبر MCP",
+   "analysis_source": "authored",
+   "license_spdx": "LGPL-3.0",
+   "license_spdx_raw": "LGPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-10T10:34:33Z",
+   "archived": false,
+   "stars": 10249,
+   "manifests": [
+    "build.gradle.kts",
+    "package.json"
+   ],
+   "ready_ar": [
+    "gradle",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "26-03-18**: Added character group chat, AI self-configuration, Ollama/NVIDIA/OpenAI Responses modes, and more development tools - **v1.9.1 · 2026-"
+    }
+   ],
+   "readme_bytes": 19347,
+   "verified_at": "2026-12-17T20:25:47Z",
+   "source": "https://api.github.com/repos/AAswordman/Operit + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "androidx/androidx",
+   "url": "https://github.com/androidx/androidx",
+   "role_ar": "مكتبات أندرويد الرسمية (Compose وغيرها)",
+   "role_source": "authored",
+   "enables_ar": "مكتبات أندرويد الرسمية: Compose وLifecycle وRoom",
+   "compose_ar": "أساس أي تطبيق، مع gradle",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:19:45Z",
+   "archived": false,
+   "stars": 6169,
+   "manifests": [
+    "build.gradle",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 3735,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/androidx/androidx + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "androidx/media",
+   "url": "https://github.com/androidx/media",
+   "role_ar": "تشغيل وسائط (ExoPlayer سابقًا)",
+   "role_source": "authored",
+   "enables_ar": "تشغيل صوت وفيديو جوه التطبيق",
+   "compose_ar": "مع Compose",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-09-08T09:23:28Z",
+   "archived": false,
+   "stars": 3129,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 6736,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/androidx/media + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "appium/appium",
+   "url": "https://github.com/appium/appium",
+   "role_ar": "أتمتة اختبار تطبيقات الموبايل",
+   "role_source": "authored",
+   "enables_ar": "أتمتة اختبار التطبيق على أجهزة حقيقية",
+   "compose_ar": "مع محاكي أندرويد في CI",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T10:29:50Z",
+   "archived": false,
+   "stars": 22351,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 10989,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/appium/appium + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "coil-kt/coil",
+   "url": "https://github.com/coil-kt/coil",
+   "role_ar": "تحميل صور غير متزامن لـCompose",
+   "role_source": "authored",
+   "enables_ar": "تحميل صور غير متزامن لـCompose",
+   "compose_ar": "مع okhttp للكاش",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:24:40Z",
+   "archived": false,
+   "stars": 11980,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 2066,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/coil-kt/coil + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "detekt/detekt",
+   "url": "https://github.com/detekt/detekt",
+   "role_ar": "تحليل ساكن لقواعد كوتلن",
+   "role_source": "authored",
+   "enables_ar": "قواعد جودة لكوتلن",
+   "compose_ar": "في CI مع gradle",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T10:41:50Z",
+   "archived": false,
+   "stars": 7141,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 13201,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/detekt/detekt + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "fastlane/fastlane",
+   "url": "https://github.com/fastlane/fastlane",
+   "role_ar": "أتمتة بناء ونشر التطبيق",
+   "role_source": "authored",
+   "enables_ar": "بناء وتوقيع ونشر آلي",
+   "compose_ar": "مع gradle وCI",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T21:33:35Z",
+   "archived": false,
+   "stars": 42662,
+   "manifests": [
+    "Gemfile"
+   ],
+   "ready_ar": [
+    "ruby"
+   ],
+   "needs": [],
+   "readme_bytes": 6239,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/fastlane/fastlane + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "google/android-emulator-container-scripts",
+   "url": "https://github.com/google/android-emulator-container-scripts",
+   "role_ar": "تشغيل محاكي أندرويد في Docker",
+   "role_source": "authored",
+   "enables_ar": "محاكي أندرويد في Docker للـCI",
+   "compose_ar": "مع appium وgradle",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-10-06T02:44:03Z",
+   "archived": false,
+   "stars": 2122,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "> --publish 5555:5555/tcp <docker-image-id> > ``` ### Running with GPU Acceleration (NVIDIA) For NVIDIA GPU acceleration, install the [NVID"
+    }
+   ],
+   "readme_bytes": 9361,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/google/android-emulator-container-scripts + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "google/dagger",
+   "url": "https://github.com/google/dagger",
+   "role_ar": "حقن تبعيات مُحقَّق وقت البناء",
+   "role_source": "authored",
+   "enables_ar": "حقن تبعيات مُتحقَّق وقت البناء",
+   "compose_ar": "مع gradle وksp",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:24:17Z",
+   "archived": false,
+   "stars": 17691,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 10465,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/google/dagger + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "google/ksp",
+   "url": "https://github.com/google/ksp",
+   "role_ar": "معالجة رموز كوتلن بدل kapt",
+   "role_source": "authored",
+   "enables_ar": "توليد كود وقت البناء بدل kapt",
+   "compose_ar": "مع Room وMoshi وDagger",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T20:15:48Z",
+   "archived": false,
+   "stars": 3478,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 17377,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/google/ksp + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "gradle/gradle",
+   "url": "https://github.com/gradle/gradle",
+   "role_ar": "نظام البناء",
+   "role_source": "authored",
+   "enables_ar": "نظام البناء والاعتماديات",
+   "compose_ar": "أساس كل مشروع أندرويد",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T08:12:49Z",
+   "archived": false,
+   "stars": 18977,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 8091,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/gradle/gradle + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "InsertKoinIO/koin",
+   "url": "https://github.com/InsertKoinIO/koin",
+   "role_ar": "حقن تبعيات خفيف لكوتلن",
+   "role_source": "authored",
+   "enables_ar": "حقن تبعيات بسيط وقت التشغيل",
+   "compose_ar": "مع Compose وViewModel",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-11T08:23:11Z",
+   "archived": false,
+   "stars": 10030,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 6235,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/InsertKoinIO/koin + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "JetBrains/kotlin",
+   "url": "https://github.com/JetBrains/kotlin",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": null,
+   "license_file": "license/ (مجلد)",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:56:48Z",
+   "archived": false,
+   "stars": 53808,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 0,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/JetBrains/kotlin + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx",
+    "needs(readme)"
+   ]
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "junit-team/junit-framework",
+   "url": "https://github.com/junit-team/junit-framework",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "EPL-2.0",
+   "license_spdx_raw": "EPL-2.0",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T13:08:56Z",
+   "archived": false,
+   "stars": 7069,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 5793,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/junit-team/junit5 + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "Kotlin/kotlinx.coroutines",
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "role_ar": "التزامن غير المتزامن في كوتلن",
+   "role_source": "authored",
+   "enables_ar": "تزامن غير متزامن بدون callbacks",
+   "compose_ar": "مع أي مكتبة شبكة أو قاعدة بيانات",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-01T12:12:50Z",
+   "archived": false,
+   "stars": 13824,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 16061,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/Kotlin/kotlinx.coroutines + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "ktlint/ktlint",
+   "url": "https://github.com/ktlint/ktlint",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T15:12:03Z",
+   "archived": false,
+   "stars": 6803,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 3334,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/pinterest/ktlint + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "lysine-dev/okhttp",
+   "url": "https://github.com/lysine-dev/okhttp",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-07T15:20:18Z",
+   "archived": false,
+   "stars": 47140,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 9686,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/square/okhttp + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "lysine-dev/retrofit",
+   "url": "https://github.com/lysine-dev/retrofit",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T19:15:24Z",
+   "archived": false,
+   "stars": 43939,
+   "manifests": [
+    "build.gradle",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 1754,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/square/retrofit + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "mockito/mockito",
+   "url": "https://github.com/mockito/mockito",
+   "role_ar": "mocking لوحدات جافا وأندرويد",
+   "role_source": "authored",
+   "enables_ar": "mocking لجافا وأندرويد",
+   "compose_ar": "مع junit5",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-08T19:13:54Z",
+   "archived": false,
+   "stars": 15449,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "enterprise Available as part of the [Tidelift](https://tidelift.com/subscription/pkg/maven-org-mockito-mockito-core) Subscription. The maintainers of"
+    }
+   ],
+   "readme_bytes": 5021,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/mockito/mockito + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "mockk/mockk",
+   "url": "https://github.com/mockk/mockk",
+   "role_ar": "mocking لكوتلن",
+   "role_source": "authored",
+   "enables_ar": "mocking بكوتلن في الاختبارات",
+   "compose_ar": "مع junit5",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T12:19:51Z",
+   "archived": false,
+   "stars": 5768,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 100442,
+   "verified_at": "2026-12-17T20:24:49Z",
+   "source": "https://api.github.com/repos/mockk/mockk + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "robolectric/robolectric",
+   "url": "https://github.com/robolectric/robolectric",
+   "role_ar": "اختبارات أندرويد على الـJVM",
+   "role_source": "authored",
+   "enables_ar": "اختبارات أندرويد على الـJVM بسرعة",
+   "compose_ar": "مع junit5",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T02:37:22Z",
+   "archived": false,
+   "stars": 6126,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 5669,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/robolectric/robolectric + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "needs_device",
+   "jareh_reason_ar": "أداة بتشتغل على جهاز أندرويد نفسه (IDE/وكيل على الموبايل) — محتاجة تليفون",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "salmanashraf/mobile-ai-agents",
+   "url": "https://github.com/salmanashraf/mobile-ai-agents",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "نظام وكلاء يخطّط ويبني ويراجع ويختبر ويصدر تطبيق موبايل",
+   "compose_ar": "مع محاكي أو جهاز، والموديل خارجي",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T09:41:12Z",
+   "archived": false,
+   "stars": 41,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 8377,
+   "verified_at": "2026-12-17T20:25:47Z",
+   "source": "https://api.github.com/repos/salmanashraf/mobile-ai-agents + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "square/leakcanary",
+   "url": "https://github.com/square/leakcanary",
+   "role_ar": "كشف تسريب الذاكرة",
+   "role_source": "authored",
+   "enables_ar": "كشف تسريب الذاكرة أثناء التطوير",
+   "compose_ar": "مع debug build",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-15T19:06:52Z",
+   "archived": false,
+   "stars": 30021,
+   "manifests": [
+    "build.gradle.kts",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 816,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/square/leakcanary + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "square/moshi",
+   "url": "https://github.com/square/moshi",
+   "role_ar": "JSON لموديلات كوتلن",
+   "role_source": "authored",
+   "enables_ar": "JSON لموديلات كوتلن",
+   "compose_ar": "مع retrofit وksp",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-10T22:25:33Z",
+   "archived": false,
+   "stars": 10167,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 29762,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/square/moshi + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "needs_device",
+   "jareh_reason_ar": "أداة بتشتغل على جهاز أندرويد نفسه (IDE/وكيل على الموبايل) — محتاجة تليفون",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "sunmughan/Conzyx",
+   "url": "https://github.com/sunmughan/Conzyx",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "IDE موبايل بـterminal لينكس وفرق وكلاء",
+   "compose_ar": "على أندرويد بدون روت",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T11:31:38Z",
+   "archived": false,
+   "stars": 9,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ls merge into the main branch. - **Team Studio UI:** Dedicated visual dashboard displaying live agent states, role badges, active tasks, log streams,"
+    }
+   ],
+   "readme_bytes": 17272,
+   "verified_at": "2026-12-17T20:25:47Z",
+   "source": "https://api.github.com/repos/sunmughan/Conzyx + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "needs_device",
+   "jareh_reason_ar": "أداة بتشتغل على جهاز أندرويد نفسه (IDE/وكيل على الموبايل) — محتاجة تليفون",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "znzsofficial/NeLuaJ",
+   "url": "https://github.com/znzsofficial/NeLuaJ",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "IDE لوا على أندرويد بوكيل برمجة وMCP",
+   "compose_ar": "بيشتغل على الجهاز نفسه بلا كمبيوتر",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-15T13:03:11Z",
+   "archived": false,
+   "stars": 37,
+   "manifests": [
+    "build.gradle.kts"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 11325,
+   "verified_at": "2026-12-17T20:25:47Z",
+   "source": "https://api.github.com/repos/znzsofficial/NeLuaJ + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "apache/kafka",
+   "url": "https://github.com/apache/kafka",
+   "role_ar": "بث أحداث موزّع",
+   "role_source": "authored",
+   "enables_ar": "بث أحداث وطوابير كبيرة",
+   "compose_ar": "مع k8s والمراقبة",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T16:54:54Z",
+   "archived": false,
+   "stars": 34496,
+   "manifests": [
+    "build.gradle",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 14713,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/apache/kafka + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "celery/celery",
+   "url": "https://github.com/celery/celery",
+   "role_ar": "مهام خلفية وطوابير ببايثون",
+   "role_source": "authored",
+   "enables_ar": "مهام خلفية موزّعة ببايثون",
+   "compose_ar": "مع redis أو rabbitmq",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-13T11:02:34Z",
+   "archived": false,
+   "stars": 29381,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml",
+    "setup.py"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "le. For enterprise ============== Available as part of the Tidelift Subscription. The maintainers of ``celery`` and thousands of other packages are w"
+    }
+   ],
+   "readme_bytes": 18082,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/celery/celery + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "drizzle-team/drizzle-orm",
+   "url": "https://github.com/drizzle-team/drizzle-orm",
+   "role_ar": "ORM بـTypeScript مع أنواع",
+   "role_source": "authored",
+   "enables_ar": "ORM بـTypeScript بأنواع كاملة",
+   "compose_ar": "مع postgres وnest أو hono",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-13T14:07:33Z",
+   "archived": false,
+   "stars": 36566,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 3241,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/drizzle-team/drizzle-orm + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "expressjs/express",
+   "url": "https://github.com/expressjs/express",
+   "role_ar": "إطار HTTP خفيف لـNode",
+   "role_source": "authored",
+   "enables_ar": "HTTP خفيف وسريع لـNode",
+   "compose_ar": "مع أي قاعدة وmiddleware",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-02T20:15:26Z",
+   "archived": false,
+   "stars": 69754,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 0,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/expressjs/express + /license + /commits?per_page=1",
+   "unverified": [
+    "needs(readme)"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "fastapi/fastapi",
+   "url": "https://github.com/fastapi/fastapi",
+   "role_ar": "API ببايثون بمخطط OpenAPI تلقائي",
+   "role_source": "authored",
+   "enables_ar": "API ببايثون + توثيق OpenAPI تلقائي",
+   "compose_ar": "مع uvicorn وpydantic",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:25:54Z",
+   "archived": false,
+   "stars": 105503,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 22339,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/fastapi/fastapi + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "gin-gonic/gin",
+   "url": "https://github.com/gin-gonic/gin",
+   "role_ar": "إطار HTTP في Go",
+   "role_source": "authored",
+   "enables_ar": "HTTP عالي الأداء في Go",
+   "compose_ar": "مع postgres",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T02:25:17Z",
+   "archived": false,
+   "stars": 89732,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 11621,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/gin-gonic/gin + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "gofiber/fiber",
+   "url": "https://github.com/gofiber/fiber",
+   "role_ar": "إطار HTTP سريع في Go",
+   "role_source": "authored",
+   "enables_ar": "HTTP سريع في Go بواجهة زي express",
+   "compose_ar": "مع أي قاعدة",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T08:27:49Z",
+   "archived": false,
+   "stars": 40931,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 38902,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/gofiber/fiber + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "grpc/grpc",
+   "url": "https://github.com/grpc/grpc",
+   "role_ar": "RPC عالي الأداء",
+   "role_source": "authored",
+   "enables_ar": "RPC سريع بين الخدمات",
+   "compose_ar": "مع protobuf وأي لغة",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:40:01Z",
+   "archived": false,
+   "stars": 45507,
+   "manifests": [
+    "CMakeLists.txt",
+    "Gemfile",
+    "Makefile",
+    "composer.json",
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.py"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (CMake)",
+    "composer",
+    "بناء من المصدر (make)",
+    "pip",
+    "pip",
+    "ruby"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "experiencing issues with gRPC. ## Performance See the [Performance dashboard](https://grafana-dot-grpc-testing.appspot.com/) for performance numbe"
+    }
+   ],
+   "readme_bytes": 4619,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/grpc/grpc + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "hasura/graphql-engine",
+   "url": "https://github.com/hasura/graphql-engine",
+   "role_ar": "GraphQL فوق قاعدة البيانات",
+   "role_source": "authored",
+   "enables_ar": "GraphQL تلقائي فوق قاعدة البيانات",
+   "compose_ar": "مع postgres",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:04:09Z",
+   "archived": false,
+   "stars": 32122,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 4924,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/hasura/graphql-engine + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "honojs/hono",
+   "url": "https://github.com/honojs/hono",
+   "role_ar": "إطار HTTP سريع لأي بيئة JS",
+   "role_source": "authored",
+   "enables_ar": "HTTP سريع يشتغل على أي runtime",
+   "compose_ar": "مع node أو Cloudflare Workers",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T08:46:56Z",
+   "archived": false,
+   "stars": 33421,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 3650,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/honojs/hono + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "keycloak/keycloak",
+   "url": "https://github.com/keycloak/keycloak",
+   "role_ar": "مصادقة وSSO",
+   "role_source": "authored",
+   "enables_ar": "مصادقة وSSO وOIDC جاهز",
+   "compose_ar": "أمام أي API",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:35:13Z",
+   "archived": false,
+   "stars": 38422,
+   "manifests": [
+    "pom.xml"
+   ],
+   "ready_ar": [
+    "maven"
+   ],
+   "needs": [],
+   "readme_bytes": 4410,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/keycloak/keycloak + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "Kludex/uvicorn",
+   "url": "https://github.com/Kludex/uvicorn",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "BSD-3-Clause",
+   "license_spdx_raw": "BSD-3-Clause",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T08:17:13Z",
+   "archived": false,
+   "stars": 11222,
+   "manifests": [
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 5053,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/encode/uvicorn + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "litestar-org/litestar",
+   "url": "https://github.com/litestar-org/litestar",
+   "role_ar": "إطار API ببايثون",
+   "role_source": "authored",
+   "enables_ar": "إطار API ببايثون عالي الأداء",
+   "compose_ar": "مع pydantic",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T11:36:14Z",
+   "archived": false,
+   "stars": 8617,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 105268,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/litestar-org/litestar + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "meilisearch/meilisearch",
+   "url": "https://github.com/meilisearch/meilisearch",
+   "role_ar": "بحث نصي فوري",
+   "role_source": "authored",
+   "enables_ar": "بحث فوري بجودة عالية",
+   "compose_ar": "مع fastapi كخدمة بحث",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T12:53:45Z",
+   "archived": false,
+   "stars": 60242,
+   "manifests": [
+    "Cargo.toml",
+    "Dockerfile"
+   ],
+   "ready_ar": [
+    "cargo",
+    "docker"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "start), then create a project and pick a region. Your project URL and API keys are on the project settings page. **Option B: Self-host.** Run the"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "ain. The engine is open source under the MIT license, so you can also self-host it. <p align=\"center\" name=\"demo\"> <a href=\"https://where2watch.me"
+    }
+   ],
+   "readme_bytes": 26954,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/meilisearch/meilisearch + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "nats-io/nats-server",
+   "url": "https://github.com/nats-io/nats-server",
+   "role_ar": "ناقل رسائل خفيف",
+   "role_source": "authored",
+   "enables_ar": "ناقل رسائل pub/sub خفيف",
+   "compose_ar": "مع taskiq وأي خدمة",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:36:27Z",
+   "archived": false,
+   "stars": 21375,
+   "manifests": [
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go"
+   ],
+   "needs": [
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "e implementations](https://nats.io/download/), and its server can run on-premise, in the cloud, at the edge, and even on a Raspberry Pi. NATS can s"
+    }
+   ],
+   "readme_bytes": 4576,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/nats-io/nats-server + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "nestjs/nest",
+   "url": "https://github.com/nestjs/nest",
+   "role_ar": "إطار Node منظم بالوحدات",
+   "role_source": "authored",
+   "enables_ar": "باكند Node منظم بالوحدات والحقن",
+   "compose_ar": "مع prisma أو drizzle",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:01:44Z",
+   "archived": false,
+   "stars": 77235,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 0,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/nestjs/nest + /license + /commits?per_page=1",
+   "unverified": [
+    "needs(readme)"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "ory/kratos",
+   "url": "https://github.com/ory/kratos",
+   "role_ar": "إدارة هوية ومصادقة",
+   "role_source": "authored",
+   "enables_ar": "هوية ومصادقة قابلة للتخصيص",
+   "compose_ar": "مع أي API عبر OIDC",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-07-29T09:30:36Z",
+   "archived": false,
+   "stars": 14053,
+   "manifests": [
+    "Makefile",
+    "go.mod",
+    "package.json"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ratos/discussions\">Discussions</a> · <a href=\"https://www.ory.com/l/sign-up-newsletter\">Newsletter</a> · <a href=\"https://www.ory.com/docs/\">Do"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "y Kratos on the Ory Network](#use-ory-kratos-on-the-ory-network) - [Self-host Ory Kratos](#self-host-ory-kratos) - [Quickstart](#quickstart) - [W"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "ive APIs compatible with the open source servers - Fair, usage based [pricing](https://www.ory.com/pricing) Sign up for a [free developer account]"
+    }
+   ],
+   "readme_bytes": 29564,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/ory/kratos + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "postgres/postgres",
+   "url": "https://github.com/postgres/postgres",
+   "role_ar": "قاعدة بيانات علائقية",
+   "role_source": "authored",
+   "enables_ar": "قاعدة علائقية موثوقة",
+   "compose_ar": "مع pgvector للبحث المتجهي",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "COPYRIGHT",
+   "license_file_source": "api",
+   "last_commit": "2026-12-17T19:41:59Z",
+   "archived": false,
+   "stars": 23222,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 989,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/postgres/postgres + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "prisma/orm",
+   "url": "https://github.com/prisma/orm",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:51:14Z",
+   "archived": false,
+   "stars": 47829,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 8265,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/prisma/prisma + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "pydantic/pydantic",
+   "url": "https://github.com/pydantic/pydantic",
+   "role_ar": "تحقق من البيانات بالأنواع",
+   "role_source": "authored",
+   "enables_ar": "تحقق وتحويل بيانات بالأنواع",
+   "compose_ar": "أساس fastapi وinstructor",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T15:10:30Z",
+   "archived": false,
+   "stars": 29960,
+   "manifests": [
+    "Makefile",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 3560,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/pydantic/pydantic + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "quarkusio/quarkus",
+   "url": "https://github.com/quarkusio/quarkus",
+   "role_ar": "جافا سريع البدء للسحابة",
+   "role_source": "authored",
+   "enables_ar": "جافا سريع البدء للـcontainers",
+   "compose_ar": "مع k8s",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:43:42Z",
+   "archived": false,
+   "stars": 16036,
+   "manifests": [
+    "pom.xml"
+   ],
+   "ready_ar": [
+    "maven"
+   ],
+   "needs": [],
+   "readme_bytes": 3751,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/quarkusio/quarkus + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "rabbitmq/rabbitmq-server",
+   "url": "https://github.com/rabbitmq/rabbitmq-server",
+   "role_ar": "وسيط رسائل بطوابير",
+   "role_source": "authored",
+   "enables_ar": "طوابير رسائل بضمانات تسليم",
+   "compose_ar": "مع celery",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:50:14Z",
+   "archived": false,
+   "stars": 14012,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 4762,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/rabbitmq/rabbitmq-server + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "redis/redis",
+   "url": "https://github.com/redis/redis",
+   "role_ar": "تخزين مؤقت وطوابير سريعة",
+   "role_source": "authored",
+   "enables_ar": "كاش وطوابير ومعدلات",
+   "compose_ar": "مع celery أو taskiq",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T11:22:48Z",
+   "archived": false,
+   "stars": 78026,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 31342,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/redis/redis + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "spring-projects/spring-boot",
+   "url": "https://github.com/spring-projects/spring-boot",
+   "role_ar": "إطار جافا للإنتاج",
+   "role_source": "authored",
+   "enables_ar": "باكند جافا متكامل للإنتاج",
+   "compose_ar": "مع postgres وkafka",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T14:01:05Z",
+   "archived": false,
+   "stars": 81961,
+   "manifests": [
+    "build.gradle",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 0,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/spring-projects/spring-boot + /license + /commits?per_page=1",
+   "unverified": [
+    "needs(readme)"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "sqlalchemy/sqlalchemy",
+   "url": "https://github.com/sqlalchemy/sqlalchemy",
+   "role_ar": "ORM وقاعدة بيانات ببايثون",
+   "role_source": "authored",
+   "enables_ar": "ORM ومخططات قاعدة بيانات",
+   "compose_ar": "مع postgres أو pgvector",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:00:28Z",
+   "archived": false,
+   "stars": 12357,
+   "manifests": [
+    "pyproject.toml",
+    "setup.py"
+   ],
+   "ready_ar": [
+    "pip",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 5701,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/sqlalchemy/sqlalchemy + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "supabase/supabase",
+   "url": "https://github.com/supabase/supabase",
+   "role_ar": "Postgres + مصادقة + تخزين جاهز",
+   "role_source": "authored",
+   "enables_ar": "Postgres + مصادقة + تخزين + API جاهز",
+   "compose_ar": "باكند كامل بسرعة",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:23:28Z",
+   "archived": false,
+   "stars": 116098,
+   "manifests": [
+    "Makefile",
+    "package.json"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "Embeddings Toolkit. [Docs](https://supabase.com/docs/guides/ai) - [x] Dashboard. ![Supabase Dashboard](https://raw.githubusercontent.com/supabase/su"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "p and start using Supabase without installing anything. You can also [self-host](https://supabase.com/docs/guides/self-hosting) and [develop locally]"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "QL. [Docs](https://supabase.com/docs/guides/graphql) - [x] Realtime subscriptions. [Docs](https://supabase.com/docs/guides/realtime) - [x] Functions."
+    }
+   ],
+   "readme_bytes": 16585,
+   "verified_at": "2026-12-17T20:24:51Z",
+   "source": "https://api.github.com/repos/supabase/supabase + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "supertokens/supertokens-core",
+   "url": "https://github.com/supertokens/supertokens-core",
+   "role_ar": "مصادقة جلسات جاهزة",
+   "role_source": "authored",
+   "enables_ar": "جلسات ومصادقة self-host جاهزة",
+   "compose_ar": "مع express أو fastapi",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-11T14:39:46Z",
+   "archived": false,
+   "stars": 15339,
+   "manifests": [
+    "build.gradle",
+    "settings.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "tokens and renders login UI widgets 2. Backend SDK: Provides APIs for sign-up, sign-in, signout, session refreshing, etc. Your Frontend will talk t"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "e used for free, forever, with no limits on the number of users. - An on-premises deployment so that you control 100% of your user data, using your"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "ee the demo app. - Please visit [our website](https://supertokens.io/pricing) to see the list of features. - We want to make features as decoupled"
+    }
+   ],
+   "readme_bytes": 23458,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/supertokens/supertokens-core + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "taskiq-python/taskiq",
+   "url": "https://github.com/taskiq-python/taskiq",
+   "role_ar": "مهام غير متزامنة ببايثون",
+   "role_source": "authored",
+   "enables_ar": "مهام غير متزامنة حديثة ببايثون",
+   "compose_ar": "مع redis أو nats",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-24T19:09:18Z",
+   "archived": false,
+   "stars": 2397,
+   "manifests": [
+    "package.json",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "npm",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 4349,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/taskiq-python/taskiq + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "temporalio/temporal",
+   "url": "https://github.com/temporalio/temporal",
+   "role_ar": "تنسيق سير عمل طويل الأمد",
+   "role_source": "authored",
+   "enables_ar": "سير عمل طويل الأمد بمقاومة فشل",
+   "compose_ar": "مع أي خدمة وقاعدة",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:00:16Z",
+   "archived": false,
+   "stars": 25137,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 3886,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/temporalio/temporal + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "typesense/typesense",
+   "url": "https://github.com/typesense/typesense",
+   "role_ar": "بحث وتوصيات سريع",
+   "role_source": "authored",
+   "enables_ar": "بحث وتوصيات سريع",
+   "compose_ar": "بديل meilisearch",
+   "analysis_source": "authored",
+   "license_spdx": "GPL-3.0",
+   "license_spdx_raw": "GPL-3.0",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T14:01:39Z",
+   "archived": false,
+   "stars": 27256,
+   "manifests": [
+    "CMakeLists.txt"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (CMake)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "transcribe (via Whisper model) and provide search results. - **Scoped API Keys:** Generate API keys that only allow access to certain records, for"
+    }
+   ],
+   "readme_bytes": 23864,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/typesense/typesense + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "valkey-io/valkey",
+   "url": "https://github.com/valkey-io/valkey",
+   "role_ar": "بديل مفتوح لريديس",
+   "role_source": "authored",
+   "enables_ar": "بديل مفتوح لريديس بنفس البروتوكول",
+   "compose_ar": "مكان redis من غير تغيير كود",
+   "analysis_source": "authored",
+   "license_spdx": "BSD-3-Clause",
+   "license_spdx_raw": "BSD-3-Clause",
+   "license_file": "COPYING",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T12:26:58Z",
+   "archived": false,
+   "stars": 28076,
+   "manifests": [
+    "CMakeLists.txt",
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (CMake)",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "](src/unit/README.md). ## Performance monitoring Valkey Performance Dashboards provide a consolidated view of throughput trends across versions, he"
+    }
+   ],
+   "readme_bytes": 15148,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/valkey-io/valkey + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "actions/runner",
+   "url": "https://github.com/actions/runner",
+   "role_ar": "مشغّل GitHub Actions",
+   "role_source": "authored",
+   "enables_ar": "تشغيل الـjobs على أجهزة تخصك",
+   "compose_ar": "مع أي workflow",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T14:57:26Z",
+   "archived": false,
+   "stars": 6465,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "nments](https://github.com/actions/virtual-environments), or you can [self-host the runner](https://help.github.com/en/actions/automating-your-workfl"
+    }
+   ],
+   "readme_bytes": 2617,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/actions/runner + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "ansible/ansible",
+   "url": "https://github.com/ansible/ansible",
+   "role_ar": "إدارة إعدادات بدون وكيل",
+   "role_source": "authored",
+   "enables_ar": "إعداد خوادم بدون وكيل",
+   "compose_ar": "مع أي VPS",
+   "analysis_source": "authored",
+   "license_spdx": "GPL-3.0",
+   "license_spdx_raw": "GPL-3.0",
+   "license_file": "COPYING",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T15:55:00Z",
+   "archived": false,
+   "stars": 71790,
+   "manifests": [
+    "pyproject.toml",
+    "requirements.txt"
+   ],
+   "ready_ar": [
+    "pip",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 6154,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/ansible/ansible + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "role_ar": "فحص ثغرات الصور والملفات",
+   "role_source": "authored",
+   "enables_ar": "فحص ثغرات الصور والملفات",
+   "compose_ar": "في CI",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T12:00:56Z",
+   "archived": false,
+   "stars": 40770,
+   "manifests": [
+    "Dockerfile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go"
+   ],
+   "needs": [],
+   "readme_bytes": 5587,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/aquasecurity/trivy + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "argoproj/argo-cd",
+   "url": "https://github.com/argoproj/argo-cd",
+   "role_ar": "نشر GitOps لـKubernetes",
+   "role_source": "authored",
+   "enables_ar": "نشر GitOps من المستودع",
+   "compose_ar": "مع k8s وhelm",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:11:02Z",
+   "archived": false,
+   "stars": 24836,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 7511,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/argoproj/argo-cd + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "bitwarden/server",
+   "url": "https://github.com/bitwarden/server",
+   "role_ar": "مدير كلمات سر self-hosted",
+   "role_source": "authored",
+   "enables_ar": "مدير كلمات سر self-hosted",
+   "compose_ar": "للفريق",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:38:21Z",
+   "archived": false,
+   "stars": 20854,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "und in our help center at: https://help.bitwarden.com/article/install-on-premise/ ### Requirements - [Docker](https://www.docker.com/community-ed"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "le=flat-square&logo=docker&logoColor=white&label=&color=2496ED) | | **Billing** | ![billing](https://img.shields.io/badge/dynamic/json?url=https%3A"
+    }
+   ],
+   "readme_bytes": 9141,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/bitwarden/server + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx",
+    "ready"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "caddyserver/caddy",
+   "url": "https://github.com/caddyserver/caddy",
+   "role_ar": "سيرفر ويب بـHTTPS تلقائي",
+   "role_source": "authored",
+   "enables_ar": "HTTPS تلقائي بدون إعداد",
+   "compose_ar": "أمام أي خدمة",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-02T16:22:20Z",
+   "archived": false,
+   "stars": 80201,
+   "manifests": [
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go"
+   ],
+   "needs": [],
+   "readme_bytes": 12656,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/caddyserver/caddy + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "cloudflare/cloudflared",
+   "url": "https://github.com/cloudflare/cloudflared",
+   "role_ar": "نفق Cloudflare",
+   "role_source": "authored",
+   "enables_ar": "نفق للوصول لخدمتك بدون IP عام",
+   "compose_ar": "مع أي خدمة محلية",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T13:15:26Z",
+   "archived": false,
+   "stars": 17035,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "udflare Tunnel, you'll need to complete a few steps in the Cloudflare dashboard: you need to add a website to your Cloudflare account. Note that toda"
+    }
+   ],
+   "readme_bytes": 7118,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/cloudflare/cloudflared + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "dependabot/dependabot-core",
+   "url": "https://github.com/dependabot/dependabot-core",
+   "role_ar": "تحديث التبعيات من GitHub",
+   "role_source": "authored",
+   "enables_ar": "تحديث تبعيات مدمج في GitHub",
+   "compose_ar": "مع actions",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:21:52Z",
+   "archived": false,
+   "stars": 5909,
+   "manifests": [
+    "Gemfile"
+   ],
+   "ready_ar": [
+    "ruby"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "script's source code](bin/dry-run.rb). For example: 1. `LOCAL_GITHUB_ACCESS_TOKEN=\"fake-GitHub-PAT\"` allows specifying a [GitHub Personal Access Token"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "tion here at GitHub, and advanced users can also leverage it to run a self-hosted version of Dependabot within their own projects / CI systems. It c"
+    }
+   ],
+   "readme_bytes": 29328,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/dependabot/dependabot-core + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "docker/compose",
+   "url": "https://github.com/docker/compose",
+   "role_ar": "تشغيل عدة حاويات محليًا",
+   "role_source": "authored",
+   "enables_ar": "تشغيل عدة خدمات محليًا بأمر واحد",
+   "compose_ar": "مع كل حاجة self-hosted",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T14:46:52Z",
+   "archived": false,
+   "stars": 39306,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 3532,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/docker/compose + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "fluxcd/flux2",
+   "url": "https://github.com/fluxcd/flux2",
+   "role_ar": "GitOps مستمر",
+   "role_source": "authored",
+   "enables_ar": "GitOps مستمر",
+   "compose_ar": "بديل أو مكمّل لargo-cd",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-10T12:55:51Z",
+   "archived": false,
+   "stars": 8810,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 6251,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/fluxcd/flux2 + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "getsentry/sentry",
+   "url": "https://github.com/getsentry/sentry",
+   "role_ar": "تتبّع الأخطاء",
+   "role_source": "authored",
+   "enables_ar": "تتبّع أخطاء الواجهة والباكند",
+   "compose_ar": "مع أي تطبيق",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:23:10Z",
+   "archived": false,
+   "stars": 46007,
+   "manifests": [
+    "Makefile",
+    "package.json",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "npm",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 5053,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/getsentry/sentry + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "gitleaks/gitleaks",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "role_ar": "فحص الأسرار في git",
+   "role_source": "authored",
+   "enables_ar": "فحص أسرار في git",
+   "compose_ar": "بوابة pre-commit أو CI",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-10-23T20:44:59Z",
+   "archived": false,
+   "stars": 31907,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "icense] Gitleaks is a tool for **detecting** secrets like passwords, API keys, and tokens in git repos, files, and whatever else you wanna throw a"
+    }
+   ],
+   "readme_bytes": 27690,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/gitleaks/gitleaks + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "grafana/grafana",
+   "url": "https://github.com/grafana/grafana",
+   "role_ar": "لوحات مراقبة",
+   "role_source": "authored",
+   "enables_ar": "لوحات مراقبة على كل المصادر",
+   "compose_ar": "مع prometheus وloki",
+   "analysis_source": "authored",
+   "license_spdx": "AGPL-3.0",
+   "license_spdx_raw": "AGPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:13:21Z",
+   "archived": false,
+   "stars": 78591,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod",
+    "package.json"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "r metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data-driven culture: - **Visualizations"
+    }
+   ],
+   "readme_bytes": 3114,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/grafana/grafana + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "grafana/loki",
+   "url": "https://github.com/grafana/loki",
+   "role_ar": "تجميع السجلات",
+   "role_source": "authored",
+   "enables_ar": "تجميع سجلات خفيف",
+   "compose_ar": "مع grafana",
+   "analysis_source": "authored",
+   "license_spdx": "AGPL-3.0",
+   "license_spdx_raw": "AGPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T16:54:27Z",
+   "archived": false,
+   "stars": 29614,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 8813,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/grafana/loki + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "hashicorp/terraform",
+   "url": "https://github.com/hashicorp/terraform",
+   "role_ar": "بنية تحتية بالكود",
+   "role_source": "authored",
+   "enables_ar": "بنية تحتية بالكود لكل المزوّدين",
+   "compose_ar": "مع أي cloud",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-08T14:01:36Z",
+   "archived": false,
+   "stars": 50507,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 3935,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/hashicorp/terraform + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "hashicorp/vault",
+   "url": "https://github.com/hashicorp/vault",
+   "role_ar": "خزنة أسرار",
+   "role_source": "authored",
+   "enables_ar": "خزنة أسرار بسياسات",
+   "compose_ar": "مع k8s وCI",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-04T23:01:53Z",
+   "archived": false,
+   "stars": 36646,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "ecret is anything that you want to tightly control access to, such as API keys, passwords, certificates, and more. Vault provides a unified interfa"
+    }
+   ],
+   "readme_bytes": 12557,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/hashicorp/vault + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "helm/helm",
+   "url": "https://github.com/helm/helm",
+   "role_ar": "إدارة نشر Kubernetes",
+   "role_source": "authored",
+   "enables_ar": "قوالب نشر Kubernetes",
+   "compose_ar": "مع argocd أو flux",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:22:01Z",
+   "archived": false,
+   "stars": 30792,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 4293,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/helm/helm + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": null,
+   "license_spdx_raw": "NOASSERTION",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:20:49Z",
+   "archived": false,
+   "stars": 34241,
+   "manifests": [
+    "Makefile",
+    "package.json"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)",
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ical_github_repo4.png\" width=\"100%\" alt=\"Infisical secrets management dashboard\" /> ## Introduction **[Infisical](https://infisical.com)** is the o"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "cal.com/\">Infisical Cloud</a> | <a href=\"https://infisical.com/docs/self-hosting/overview\">Self-Hosting</a> | <a href=\"https://infisical.com/docs"
+    }
+   ],
+   "readme_bytes": 20190,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/infisical/infisical + /license + /commits?per_page=1",
+   "unverified": [
+    "license_spdx"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "jaegertracing/jaeger",
+   "url": "https://github.com/jaegertracing/jaeger",
+   "role_ar": "تتبّع موزّع",
+   "role_source": "authored",
+   "enables_ar": "تتبّع موزّع للطلبات",
+   "compose_ar": "مع opentelemetry",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T04:00:20Z",
+   "archived": false,
+   "stars": 23533,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 13687,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/jaegertracing/jaeger + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "k3s-io/k3s",
+   "url": "https://github.com/k3s-io/k3s",
+   "role_ar": "Kubernetes خفيف",
+   "role_source": "authored",
+   "enables_ar": "Kubernetes خفيف لجهاز واحد",
+   "compose_ar": "مع helm",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:19:52Z",
+   "archived": false,
+   "stars": 34737,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "docker-compose.yml",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "docker compose",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 10804,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/k3s-io/k3s + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "kubernetes/kubernetes",
+   "url": "https://github.com/kubernetes/kubernetes",
+   "role_ar": "تنسيق الحاويات",
+   "role_source": "authored",
+   "enables_ar": "تنسيق حاويات وتوسّع",
+   "compose_ar": "مع helm وargo-cd",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T20:03:58Z",
+   "archived": false,
+   "stars": 127771,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 4236,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/kubernetes/kubernetes + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "louislam/uptime-kuma",
+   "url": "https://github.com/louislam/uptime-kuma",
+   "role_ar": "مراقبة توفر الخدمات",
+   "role_source": "authored",
+   "enables_ar": "مراقبة توفر المواقع والخدمات",
+   "compose_ar": "مع تنبيهات",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T15:05:50Z",
+   "archived": false,
+   "stars": 95671,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "6205815-ad62-488c-83ec-a5b0d0689f7c.jpg\" width=\"700\" alt=\"Uptime Kuma Dashboard Screenshot\" /> ## 🥔 Live Demo Try it! Demo Server (Location: Frank"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "me Kuma Logo\" /> </div> # Uptime Kuma Uptime Kuma is an easy-to-use self-hosted monitoring tool. <a target=\"_blank\" href=\"https://github.com/louis"
+    }
+   ],
+   "readme_bytes": 8349,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/louislam/uptime-kuma + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "moby/moby",
+   "url": "https://github.com/moby/moby",
+   "role_ar": "محرك دوكر الأساسي",
+   "role_source": "authored",
+   "enables_ar": "محرك الحاويات الأساسي",
+   "compose_ar": "أساس docker/compose",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T14:54:55Z",
+   "archived": false,
+   "stars": 72393,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 5487,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/moby/moby + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "nektos/act",
+   "url": "https://github.com/nektos/act",
+   "role_ar": "تشغيل GitHub Actions محليًا",
+   "role_source": "authored",
+   "enables_ar": "تشغيل الـworkflow محليًا قبل الرفع",
+   "compose_ar": "مع docker",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-11-27T23:49:21Z",
+   "archived": false,
+   "stars": 72957,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 3260,
+   "verified_at": "2026-12-17T20:24:53Z",
+   "source": "https://api.github.com/repos/nektos/act + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "netdata/netdata",
+   "url": "https://github.com/netdata/netdata",
+   "role_ar": "مراقبة فورية للخادم",
+   "role_source": "authored",
+   "enables_ar": "مراقبة فورية بلا إعداد",
+   "compose_ar": "على أي خادم",
+   "analysis_source": "authored",
+   "license_spdx": "GPL-3.0",
+   "license_spdx_raw": "GPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:42:46Z",
+   "archived": false,
+   "stars": 81943,
+   "manifests": [
+    "CMakeLists.txt",
+    "Dockerfile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (CMake)",
+    "docker"
+   ],
+   "needs": [
+    {
+     "kind": "gpu",
+     "label_ar": "GPU",
+     "source_quote": "kernel features and hardware sensors for errors, including Intel/AMD/Nvidia GPUs, PCI AER, RAM EDAC, IPMI, S.M.A.R.T, Intel RAPL, NVMe, fans, pow"
+    },
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ime** – Every piece of data gets its meaning when it is collected, so dashboards build themselves and every chart is correct. * **Machine learning th"
+    },
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "erience and uptime views<br>• RBAC, SSO, SCIM<br>• SaaS or Enterprise On-Prem<br>• Free community tier<br>• Data stays on your infrastructure |"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "guration for alerts and data collection * Role-based access control * Free tier available > [!NOTE] > Netdata Cloud is optional. Your data stays i"
+    }
+   ],
+   "readme_bytes": 33847,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/netdata/netdata + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "nginx/nginx",
+   "url": "https://github.com/nginx/nginx",
+   "role_ar": "سيرفر ويب وبروكسي",
+   "role_source": "authored",
+   "enables_ar": "سيرفر ويب وبروكسي",
+   "compose_ar": "أمام أي خدمة",
+   "analysis_source": "authored",
+   "license_spdx": "BSD-2-Clause",
+   "license_spdx_raw": "BSD-2-Clause",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:09:35Z",
+   "archived": false,
+   "stars": 34517,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 14567,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/nginx/nginx + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ]
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "open-telemetry/opentelemetry-collector",
+   "url": "https://github.com/open-telemetry/opentelemetry-collector",
+   "role_ar": "جمع تتبّع ومقاييس وسجلات",
+   "role_source": "authored",
+   "enables_ar": "موحّد تتبّع ومقاييس وسجلات",
+   "compose_ar": "يرسل لjaeger أو prometheus",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T19:19:32Z",
+   "archived": false,
+   "stars": 7884,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "via video calls. If you are new to the CNCF Slack community, you can [create an account](https://slack.cncf.io/). Everyone is invited to join those calls, wh"
+    }
+   ],
+   "readme_bytes": 24583,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/open-telemetry/opentelemetry-collector + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "opentofu/opentofu",
+   "url": "https://github.com/opentofu/opentofu",
+   "role_ar": "بديل مفتوح لـTerraform",
+   "role_source": "authored",
+   "enables_ar": "بديل مفتوح لـterraform",
+   "compose_ar": "نفس ملفات HCL",
+   "analysis_source": "authored",
+   "license_spdx": "MPL-2.0",
+   "license_spdx_raw": "MPL-2.0",
+   "license_file": ".licensei.toml",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T13:11:12Z",
+   "archived": false,
+   "stars": 31260,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 4419,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/opentofu/opentofu + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "podman-container-tools/podman",
+   "url": "https://github.com/podman-container-tools/podman",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:51:02Z",
+   "archived": false,
+   "stars": 33540,
+   "manifests": [
+    "Makefile",
+    "go.mod",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)",
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 14638,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/containers/podman + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "pre-commit/pre-commit",
+   "url": "https://github.com/pre-commit/pre-commit",
+   "role_ar": "بوابات قبل الكوميت",
+   "role_source": "authored",
+   "enables_ar": "بوابات تلقائية قبل الكوميت",
+   "compose_ar": "مع ktlint وdetekt وgitleaks",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-11T21:22:16Z",
+   "archived": false,
+   "stars": 15738,
+   "manifests": [
+    "setup.py"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [],
+   "readme_bytes": 480,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/pre-commit/pre-commit + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend",
+    "publish"
+   ],
+   "repo": "prometheus/prometheus",
+   "url": "https://github.com/prometheus/prometheus",
+   "role_ar": "جمع مقاييس وتنبيهات",
+   "role_source": "authored",
+   "enables_ar": "مقاييس وتنبيهات",
+   "compose_ar": "مع grafana",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T15:37:52Z",
+   "archived": false,
+   "stars": 68416,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "very** or **static configuration** * Multiple modes of **graphing and dashboarding support** * Support for hierarchical and horizontal **federation**"
+    }
+   ],
+   "readme_bytes": 9689,
+   "verified_at": "2026-12-17T20:24:55Z",
+   "source": "https://api.github.com/repos/prometheus/prometheus + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "pulumi/pulumi",
+   "url": "https://github.com/pulumi/pulumi",
+   "role_ar": "بنية تحتية بكود لغات عادية",
+   "role_source": "authored",
+   "enables_ar": "بنية تحتية بلغات برمجة عادية",
+   "compose_ar": "مع k8s أو cloud",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:08:09Z",
+   "archived": false,
+   "stars": 26014,
+   "manifests": [
+    "Makefile"
+   ],
+   "ready_ar": [
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "{ attributes: [{ name: \"id\", type: \"S\" }], hashKey: \"id\", billingMode: \"PAY_PER_REQUEST\", }); aws.cloudwatch.onSchedule(\"daily-yc-snap"
+    }
+   ],
+   "readme_bytes": 10210,
+   "verified_at": "2026-12-17T20:24:54Z",
+   "source": "https://api.github.com/repos/pulumi/pulumi + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "renovatebot/renovate",
+   "url": "https://github.com/renovatebot/renovate",
+   "role_ar": "تحديث التبعيات تلقائيًا",
+   "role_source": "authored",
+   "enables_ar": "تحديث تبعيات آلي بـPR",
+   "compose_ar": "مع CI",
+   "analysis_source": "authored",
+   "license_spdx": "AGPL-3.0",
+   "license_spdx_raw": "AGPL-3.0",
+   "license_file": "license",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T18:24:53Z",
+   "archived": false,
+   "stars": 23546,
+   "manifests": [
+    "package.json",
+    "pyproject.toml"
+   ],
+   "ready_ar": [
+    "npm",
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "self_host",
+     "label_ar": "تشغيل ذاتي (self-host)",
+     "source_quote": "responds with priority to user activity. Mend offers cloud-hosted and self-hosted solutions. See the options below. ### Mend Renovate Community (Clo"
+    },
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "ee) - [Mend Renovate Enterprise](https://www.mend.io/mend-renovate/) (Paid plan) ### Other ways to run Renovate If you cannot use a pre-built job s"
+    }
+   ],
+   "readme_bytes": 7280,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/renovatebot/renovate + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "restic/restic",
+   "url": "https://github.com/restic/restic",
+   "role_ar": "نسخ احتياطي مشفّر",
+   "role_source": "authored",
+   "enables_ar": "نسخ احتياطي مشفّر",
+   "compose_ar": "مع أي تخزين",
+   "analysis_source": "authored",
+   "license_spdx": "BSD-2-Clause",
+   "license_spdx_raw": "BSD-2-Clause",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-08T18:33:35Z",
+   "archived": false,
+   "stars": 37940,
+   "manifests": [
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [],
+   "readme_bytes": 5801,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/restic/restic + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "semantic-release/semantic-release",
+   "url": "https://github.com/semantic-release/semantic-release",
+   "role_ar": "إصدارات وسجل تغييرات آلي",
+   "role_source": "authored",
+   "enables_ar": "إصدارات وسجل تغييرات آلي",
+   "compose_ar": "مع CI",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-14T23:45:41Z",
+   "archived": false,
+   "stars": 24237,
+   "manifests": [
+    "package.json"
+   ],
+   "ready_ar": [
+    "npm"
+   ],
+   "needs": [],
+   "readme_bytes": 15219,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/semantic-release/semantic-release + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "sigstore/cosign",
+   "url": "https://github.com/sigstore/cosign",
+   "role_ar": "توقيع الصور والتحقق منها",
+   "role_source": "authored",
+   "enables_ar": "توقيع الصور والتحقق منها",
+   "compose_ar": "مع CI وregistry",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T17:53:30Z",
+   "archived": false,
+   "stars": 6536,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "for more information. ### Blobs You can publish an artifact with `cosign upload blob`: ```shell $ echo \"my first artifact\" > artifact $ BLOB_SUM"
+    }
+   ],
+   "readme_bytes": 34333,
+   "verified_at": "2026-12-17T20:24:57Z",
+   "source": "https://api.github.com/repos/sigstore/cosign + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "traefik/traefik",
+   "url": "https://github.com/traefik/traefik",
+   "role_ar": "بوابة عكسية تكتشف الخدمات",
+   "role_source": "authored",
+   "enables_ar": "بوابة عكسية تكتشف الخدمات",
+   "compose_ar": "مع docker أو k8s",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE.md",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-17T10:28:08Z",
+   "archived": false,
+   "stars": 66002,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "account",
+     "label_ar": "حساب/تسجيل",
+     "source_quote": "ontend of Traefik. ![Web UI Providers](docs/content/assets/img/webui-dashboard.png) ## Documentation You can find the complete documentation of Tr"
+    }
+   ],
+   "readme_bytes": 7861,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/traefik/traefik + /license + /commits?per_page=1",
+   "unverified": []
+  },
+  {
+   "category": "DevOps",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "publish"
+   ],
+   "repo": "trufflesecurity/trufflehog",
+   "url": "https://github.com/trufflesecurity/trufflehog",
+   "role_ar": "كشف أسرار مسرّبة",
+   "role_source": "authored",
+   "enables_ar": "كشف أسرار مسرّبة في تاريخ git",
+   "compose_ar": "في CI قبل الدمج",
+   "analysis_source": "authored",
+   "license_spdx": "AGPL-3.0",
+   "license_spdx_raw": "AGPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-12-16T20:19:54Z",
+   "archived": false,
+   "stars": 30167,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "machine uses to authenticate itself to another machine. This includes API keys, database passwords, private encryption keys, and more. ## Discover"
+    }
+   ],
+   "readme_bytes": 39157,
+   "verified_at": "2026-12-17T20:24:56Z",
+   "source": "https://api.github.com/repos/trufflesecurity/trufflehog + /license + /commits?per_page=1",
+   "unverified": []
+  }
+ ]
+}
