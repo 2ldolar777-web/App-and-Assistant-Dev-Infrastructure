@@ -54,7 +54,7 @@
 # ٣) أعِد التوليد
 python3 build-docs.py
 # ٤) تحقق
-./verify.sh
+bash verify.sh
 # ٥) ارفع على فرع review/... وافتح PR — مفيش كوميت على main
 ```
 
