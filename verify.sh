@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
 # verify.sh — يقيس كل أداة في tools.json تاني من GitHub API ويقارنها باللي مكتوب.
 #
-#   ./verify.sh                  # كل الأدوات
-#   ./verify.sh --only Android   # مجلد واحد
-#   ./verify.sh --limit 20       # أول ٢٠
-#   ./verify.sh --skip 40        # كمّل من بعد ٤٠ (لما حد المعدل يقف)
-#   ./verify.sh --json           # مخرجات للبرامج
+#   bash verify.sh                  # كل الأدوات
+#   bash verify.sh --only Android   # مجلد واحد
+#   bash verify.sh --limit 20       # أول ٢٠
+#   bash verify.sh --skip 40        # كمّل من بعد ٤٠ (لما حد المعدل يقف)
+#   bash verify.sh --json           # مخرجات للبرامج
 #
 # محتاج curl + python3.
 # من غير توكن: GitHub بيسمح بـ٦٠ طلب/ساعة، والسكربت محتاج ~٣ لكل أداة.
-#   GITHUB_TOKEN=xxx ./verify.sh   ← يرفع الحد لـ٥٠٠٠/ساعة
+#   GITHUB_TOKEN=xxx bash verify.sh   ← يرفع الحد لـ٥٠٠٠/ساعة
 # لو الحد خلص: السكربت بيوقف بهدوء ويقول كام اتفحص وكام فاضل وإمتى يتجدد.
 #
 # كود الخروج: 0 مطابق · 1 فيه اختلاف · 2 مااكتملش (حد المعدل أو حقول مااتقاستش)
@@ -92,7 +92,7 @@ s = {'checked': checked, 'ok': checked-bad-unk, 'mismatch': bad, 'unknown': unk,
      'data_measured_at': d['measured_at'],
      'checked_at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),
      'stopped_by_rate_limit': stopped,
-     'resume_with': f'./verify.sh --skip {stopped["at_index"]}' if stopped else None}
+     'resume_with': f'bash verify.sh --skip {stopped["at_index"]}' if stopped else None}
 if as_json:
     print(json.dumps({'summary': s, 'rows': rows}, ensure_ascii=False, indent=1))
 else:
