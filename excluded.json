@@ -1,0 +1,169 @@
+{
+ "measured_at": "2026-12-17T20:24:44Z",
+ "items": [
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "google/accompanist",
+   "url": "https://github.com/google/accompanist",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "ASSETS_LICENSE.txt",
+   "license_file_source": "root-contents",
+   "last_commit": "2025-08-18T20:49:30Z",
+   "archived": false,
+   "stars": 7867,
+   "manifests": [
+    "build.gradle"
+   ],
+   "ready_ar": [
+    "gradle"
+   ],
+   "needs": [],
+   "readme_bytes": 6106,
+   "verified_at": "2026-12-17T20:24:48Z",
+   "source": "https://api.github.com/repos/google/accompanist + /license + /commits?per_page=1",
+   "unverified": [],
+   "exclusion_kind": "stale",
+   "exclusion_reason": "آخر كوميت 2025-08-18T20:49:30Z — أقدم من 365 يوم من تاريخ القياس"
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "android/testing-samples",
+   "url": "https://github.com/android/testing-samples",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "Apache-2.0",
+   "license_spdx_raw": "Apache-2.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2025-07-18T16:15:20Z",
+   "archived": false,
+   "stars": 9292,
+   "manifests": [],
+   "ready_ar": [],
+   "needs": [],
+   "readme_bytes": 8941,
+   "verified_at": "2026-12-17T20:24:50Z",
+   "source": "https://api.github.com/repos/android/testing-samples + /license + /commits?per_page=1",
+   "unverified": [
+    "ready"
+   ],
+   "exclusion_kind": "stale",
+   "exclusion_reason": "آخر كوميت 2025-07-18T16:15:20Z — أقدم من 365 يوم من تاريخ القياس"
+  },
+  {
+   "repo": "google/gradle-recipes",
+   "category": "Android",
+   "url": "https://github.com/google/gradle-recipes",
+   "exclusion_kind": "unreadable",
+   "exclusion_reason": "تعذّرت قراءته من GitHub API (http 404)",
+   "verified_at": null,
+   "source": null
+  },
+  {
+   "category": "Backend",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "backend"
+   ],
+   "repo": "minio/minio",
+   "url": "https://github.com/minio/minio",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "AGPL-3.0",
+   "license_spdx_raw": "AGPL-3.0",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2026-02-12T20:18:48Z",
+   "archived": true,
+   "stars": 61214,
+   "manifests": [
+    "Dockerfile",
+    "Makefile",
+    "go.mod"
+   ],
+   "ready_ar": [
+    "docker",
+    "go",
+    "بناء من المصدر (make)"
+   ],
+   "needs": [
+    {
+     "kind": "paid",
+     "label_ar": "بيذكر خطة مدفوعة",
+     "source_quote": "community use (free license) > - **[AIStor Enterprise](https://min.io/pricing)** — Distributed edition with commercial support --- # MinIO Quicks"
+    }
+   ],
+   "readme_bytes": 8950,
+   "verified_at": "2026-12-17T20:24:52Z",
+   "source": "https://api.github.com/repos/minio/minio + /license + /commits?per_page=1",
+   "unverified": [],
+   "exclusion_kind": "archived",
+   "exclusion_reason": "المستودع مؤرشف على GitHub (archived=true، قياس 2026-12-17T20:24:52Z)"
+  },
+  {
+   "category": "Android",
+   "usable_for_jareh": "yes",
+   "jareh_reason_ar": "مجانية ومحلية أو self-host — مفيش مفتاح مدفوع ولا GPU إجباري في نص المستودع",
+   "apply_to": [
+    "android-app"
+   ],
+   "repo": "redeyes420dev/codex-android-ai-agent",
+   "url": "https://github.com/redeyes420dev/codex-android-ai-agent",
+   "role_ar": "",
+   "role_source": "authored",
+   "enables_ar": "",
+   "compose_ar": "",
+   "analysis_source": "authored",
+   "license_spdx": "MIT",
+   "license_spdx_raw": "MIT",
+   "license_file": "LICENSE",
+   "license_file_source": "root-contents",
+   "last_commit": "2025-08-26T07:29:25Z",
+   "archived": false,
+   "stars": 4,
+   "manifests": [
+    "requirements.txt",
+    "setup.py"
+   ],
+   "ready_ar": [
+    "pip"
+   ],
+   "needs": [
+    {
+     "kind": "api_key",
+     "label_ar": "مفتاح API",
+     "source_quote": "at `~/.cadx/config.yaml`: ```yaml ai_providers: - name: openai api_key: \"${OPENAI_API_KEY}\" model: gpt-4 enabled: true - name"
+    }
+   ],
+   "readme_bytes": 10679,
+   "verified_at": "2026-12-17T20:25:47Z",
+   "source": "https://api.github.com/repos/redeyes420dev/codex-android-ai-agent + /license + /commits?per_page=1",
+   "unverified": [],
+   "exclusion_kind": "stale",
+   "exclusion_reason": "آخر كوميت 2025-08-26T07:29:25Z — أقدم من 365 يوم من تاريخ القياس"
+  }
+ ]
+}
