@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "measured_at": "2026-12-17T20:24:44Z",
+ "measured_at": "2026-12-18T00:11:05Z",
  "cutoff_days": 365,
  "cutoff_date": "2025-12-17",
  "measured_from": "GitHub REST API v3: /repos · /license · /commits?per_page=1 · /contents (الجذر) · README الخام",
@@ -167,7 +167,7 @@
    "license_spdx_raw": "NOASSERTION",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:17:39Z",
+   "last_commit": "2026-12-17T23:53:06Z",
    "archived": false,
    "stars": 65231,
    "manifests": [
@@ -201,7 +201,7 @@
     }
    ],
    "readme_bytes": 41019,
-   "verified_at": "2026-12-17T20:24:45Z",
+   "verified_at": "2026-12-18T00:11:01Z",
    "source": "https://api.github.com/repos/BerriAI/litellm + /license + /commits?per_page=1",
    "unverified": [
     "license_spdx"
@@ -507,7 +507,7 @@
    "license_spdx_raw": "Apache-2.0",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:22:01Z",
+   "last_commit": "2026-12-17T23:52:18Z",
    "archived": false,
    "stars": 22700,
    "manifests": [
@@ -518,7 +518,7 @@
    ],
    "needs": [],
    "readme_bytes": 9452,
-   "verified_at": "2026-12-17T20:24:48Z",
+   "verified_at": "2026-12-18T00:11:01Z",
    "source": "https://api.github.com/repos/google/adk-python + /license + /commits?per_page=1",
    "unverified": []
   },
@@ -699,7 +699,7 @@
    "license_spdx_raw": "NOASSERTION",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:07:14Z",
+   "last_commit": "2026-12-17T23:15:49Z",
    "archived": false,
    "stars": 38763,
    "manifests": [
@@ -728,7 +728,7 @@
     }
    ],
    "readme_bytes": 58771,
-   "verified_at": "2026-12-17T20:24:46Z",
+   "verified_at": "2026-12-18T00:11:02Z",
    "source": "https://api.github.com/repos/langfuse/langfuse + /license + /commits?per_page=1",
    "unverified": [
     "license_spdx"
@@ -1288,7 +1288,7 @@
    "license_spdx_raw": "MIT",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:20:08Z",
+   "last_commit": "2026-12-17T20:48:10Z",
    "archived": false,
    "stars": 39566,
    "manifests": [
@@ -1299,7 +1299,7 @@
    ],
    "needs": [],
    "readme_bytes": 5056,
-   "verified_at": "2026-12-17T20:24:45Z",
+   "verified_at": "2026-12-18T00:11:02Z",
    "source": "https://api.github.com/repos/stanfordnlp/dspy + /license + /commits?per_page=1",
    "unverified": []
   },
@@ -1479,7 +1479,7 @@
    "license_spdx_raw": "Apache-2.0",
    "license_file": "LICENSE.txt",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:19:45Z",
+   "last_commit": "2026-12-18T00:05:50Z",
    "archived": false,
    "stars": 6169,
    "manifests": [
@@ -1491,7 +1491,7 @@
    ],
    "needs": [],
    "readme_bytes": 3735,
-   "verified_at": "2026-12-17T20:24:48Z",
+   "verified_at": "2026-12-18T00:11:02Z",
    "source": "https://api.github.com/repos/androidx/androidx + /license + /commits?per_page=1",
    "unverified": []
   },
@@ -2968,7 +2968,7 @@
    "license_spdx_raw": "NOASSERTION",
    "license_file": "COPYRIGHT",
    "license_file_source": "api",
-   "last_commit": "2026-12-17T19:41:59Z",
+   "last_commit": "2026-12-17T22:42:00Z",
    "archived": false,
    "stars": 23222,
    "manifests": [
@@ -2979,7 +2979,7 @@
    ],
    "needs": [],
    "readme_bytes": 989,
-   "verified_at": "2026-12-17T20:24:50Z",
+   "verified_at": "2026-12-18T00:11:03Z",
    "source": "https://api.github.com/repos/postgres/postgres + /license + /commits?per_page=1",
    "unverified": [
     "license_spdx"
@@ -3879,7 +3879,7 @@
    "license_spdx_raw": "NOASSERTION",
    "license_file": "LICENSE.md",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T20:23:10Z",
+   "last_commit": "2026-12-17T23:57:13Z",
    "archived": false,
    "stars": 46007,
    "manifests": [
@@ -3894,7 +3894,7 @@
    ],
    "needs": [],
    "readme_bytes": 5053,
-   "verified_at": "2026-12-17T20:24:55Z",
+   "verified_at": "2026-12-18T00:11:03Z",
    "source": "https://api.github.com/repos/getsentry/sentry + /license + /commits?per_page=1",
    "unverified": [
     "license_spdx"
@@ -4006,7 +4006,7 @@
    "license_spdx_raw": "AGPL-3.0",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T16:54:27Z",
+   "last_commit": "2026-12-17T23:25:59Z",
    "archived": false,
    "stars": 29614,
    "manifests": [
@@ -4019,7 +4019,7 @@
    ],
    "needs": [],
    "readme_bytes": 8813,
-   "verified_at": "2026-12-17T20:24:55Z",
+   "verified_at": "2026-12-18T00:11:04Z",
    "source": "https://api.github.com/repos/grafana/loki + /license + /commits?per_page=1",
    "unverified": []
   },
@@ -4433,7 +4433,7 @@
    "license_spdx_raw": "GPL-3.0",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T19:42:46Z",
+   "last_commit": "2026-12-17T20:41:17Z",
    "archived": false,
    "stars": 81943,
    "manifests": [
@@ -4467,7 +4467,7 @@
     }
    ],
    "readme_bytes": 33847,
-   "verified_at": "2026-12-17T20:24:55Z",
+   "verified_at": "2026-12-18T00:11:04Z",
    "source": "https://api.github.com/repos/netdata/netdata + /license + /commits?per_page=1",
    "unverified": []
   },
@@ -4520,7 +4520,7 @@
    "license_spdx_raw": "Apache-2.0",
    "license_file": "LICENSE",
    "license_file_source": "root-contents",
-   "last_commit": "2026-12-17T19:19:32Z",
+   "last_commit": "2026-12-17T21:52:02Z",
    "archived": false,
    "stars": 7884,
    "manifests": [
@@ -4539,7 +4539,7 @@
     }
    ],
    "readme_bytes": 24583,
-   "verified_at": "2026-12-17T20:24:55Z",
+   "verified_at": "2026-12-18T00:11:05Z",
    "source": "https://api.github.com/repos/open-telemetry/opentelemetry-collector + /license + /commits?per_page=1",
    "unverified": []
   },
