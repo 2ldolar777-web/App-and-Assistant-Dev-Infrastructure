@@ -1,6 +1,6 @@
 # التحليل — كل رقم مقيس، وكل ادعاء معاه اقتباسه
 
-**آخر دورة قياس: `2026-12-17T20:24:44Z`.** المصدر: GitHub REST API v3: /repos · /license · /commits?per_page=1 · /contents (الجذر) · README الخام.
+**آخر دورة قياس: `2026-12-18T00:11:05Z`.** المصدر: GitHub REST API v3: /repos · /license · /commits?per_page=1 · /contents (الجذر) · README الخام.
 
 **العدد: ١٢٧ أداة** — Agents ٣٢ · Android ٢٦ · Backend ٣١ · DevOps ٣٨.
 
@@ -130,7 +130,7 @@
 | الأداة | جاهزة إزاي (من ملفات البناء) | محتاجة إيه (بالاقتباس) | جارح: تستخدم؟ · فين | الرخصة · ملفها | آخر كوميت | ★ |
 |---|---|---|---|---|---|---|
 | Operit | gradle · npm | GPU: «26-03-18**: Added character group chat, AI self-configuratio…» | needs_device · builds:agent | `LGPL-3.0` · `LICENSE` | 2026-12-10 | 10249 |
-| androidx | gradle | مفيش إشارة في README | yes · inside:android-app | `Apache-2.0` · `LICENSE.txt` | 2026-12-17 | 6169 |
+| androidx | gradle | مفيش إشارة في README | yes · inside:android-app | `Apache-2.0` · `LICENSE.txt` | 2026-12-18 | 6169 |
 | media | gradle | مفيش إشارة في README | yes · inside:android-app | `Apache-2.0` · `LICENSE` | 2026-09-08 | 3129 |
 | appium | npm | مفيش إشارة في README | yes · builds:test | `Apache-2.0` · `LICENSE` | 2026-12-17 | 22351 |
 | coil | gradle | مفيش إشارة في README | yes · inside:android-app | `Apache-2.0` · `LICENSE.txt` | 2026-12-17 | 11980 |
@@ -565,8 +565,8 @@
 ## تحقّق بنفسك
 
 ```bash
-./verify.sh                 # كل الأدوات
-./verify.sh --only Android  # مجلد واحد
+bash verify.sh              # كل الأدوات
+bash verify.sh --only Android  # مجلد واحد
 ```
 
 السكربت بيقيس تاني من GitHub API ويقارن بالبيانات، وبيخرج **بكود فشل** عند أي فرق.
